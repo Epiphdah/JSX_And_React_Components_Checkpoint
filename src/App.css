@@ -1,38 +1,90 @@
-.App {
-  text-align: center;
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+body{
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #000000, #1a0000, #3b0000);
   min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.app{
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+}
+
+.product-card{
+  width: 420px;
+  background: rgba(255,255,255,0.08) !important;
+  border: 1px solid rgba(255,255,255,0.15) !important;
+  border-radius: 25px !important;
+  overflow: hidden;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 15px 40px rgba(255,0,0,0.35);
+  transition: 0.4s ease;
+}
+
+.product-card:hover{
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 60px rgba(255,0,0,0.6);
+}
+
+.product-image{
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.card-body{
+  padding: 25px !important;
+}
+
+.product-name{
   color: white;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 15px;
 }
 
-.App-link {
-  color: #61dafb;
+.product-price{
+  color: #ff2e63;
+  font-weight: bold;
+  margin-bottom: 15px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.product-description{
+  color: #d6d6d6;
+  line-height: 1.7;
+  font-size: 0.95rem;
 }
+
+.greeting-container{
+  text-align: center;
+  margin-top: 25px;
+}
+
+.greeting{
+  color: white;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.profile-image{
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 4px solid #ff2e63;
+  box-shadow: 0 0 25px rgba(255,0,0,0.6);
+  transition: 0.3s;
+}
+
+.profile-image:hover{
+  transform: scale(1.1) rotate(5deg);
+}
+
